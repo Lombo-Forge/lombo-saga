@@ -13,7 +13,7 @@
 
 Keeps your [Kavita](https://github.com/Kareadita/Kavita) collections for book series filled. A series often shows up as several unrelated entries; you write one rule, and every matching book, including the next one you add, lands in the same collection.
 
-> **Status:** checked against a throwaway Kavita 0.9.1 with a handful of test books, not yet against a large real library. Keep it in dry-run mode until `plan` shows what you expect.
+> **Status:** checked against a throwaway Kavita 0.9.1 with a handful of test books, and running with writes on one small real library. Not yet tried against a large one. Keep it in dry-run mode until `plan` shows what you expect.
 
 ```text
 $ lombo-saga plan
