@@ -28,6 +28,8 @@ would create Lake: +1 (Blue Lake)
 - [Install in a minute](#install-in-a-minute)
 - [Commands](#commands)
 - [Settings](#settings)
+- [What stays the same in 1.x](#what-stays-the-same-in-1x)
+- [What is not verified](#what-is-not-verified)
 - [Contributing and licence](#contributing-and-licence)
 
 ## What it does and does not do
@@ -76,6 +78,22 @@ It starts in dry-run mode. Run `lombo-saga plan`, then set `LOMBO_SAGA_DRY_RUN=f
 ## Settings
 
 Everything is an environment variable, listed with defaults in [.env.example](.env.example). The API key has your account's full rights, so keep `.env` private.
+
+## What stays the same in 1.x
+
+The command names and their options, the `LOMBO_SAGA_*` setting names and what they mean, and the rules file described under [Rules](#rules) will not change in
+1.x. New commands, settings and fields can be added, and a new setting has a default that keeps the old behaviour.
+Something that has to go is named in the release notes of the release before it is removed.
+
+## What is not verified
+
+Run against a throwaway Kavita 0.9.1 with a handful of test books, and with writes on one small real library. On
+2026-11-30 a look at that library in the browser found its seven collections and no book of a series missing from its
+collection.
+
+- A large library. The most it reads is 200 pages of 200 series, so 40,000 series.
+- Kavita versions other than 0.9.1.
+- Rules that match by author only ran against an `Author/Title` folder layout; other layouts have unit tests only.
 
 ## Contributing and licence
 
