@@ -30,6 +30,7 @@ would create Lake: +1 (Blue Lake)
 - [Settings](#settings)
 - [What stays the same in 1.x](#what-stays-the-same-in-1x)
 - [What is not verified](#what-is-not-verified)
+- [Go further](#go-further)
 - [Contributing and licence](#contributing-and-licence)
 
 ## What it does and does not do
@@ -94,6 +95,16 @@ collection.
 - A large library. The most it reads is 200 pages of 200 series, so 40,000 series.
 - Kavita versions other than 0.9.1.
 - Rules that match by author only ran against an `Author/Title` folder layout; other layouts have unit tests only.
+
+## Go further
+
+The quick start above is the whole app; nothing here is needed to use it. When you want more:
+
+- **Tune it:** every setting is in [Settings](#settings) and [.env.example](.env.example).
+- **Change what it does:** open this repository in a coding agent and ask for the change; its `adapt` skill
+  (`.claude/skills/adapt/`) keeps the safety checks in place. How the code is laid out: [docs/architecture.md](docs/architecture.md).
+- **Wire it into a whole server**, next to the other Lombo-Forge apps, the way the author's is:
+  [the map](https://github.com/Lombo-Forge/lombo/blob/main/docs/integrate.md).
 
 ## Contributing and licence
 
