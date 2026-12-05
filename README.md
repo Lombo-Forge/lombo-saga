@@ -86,7 +86,8 @@ Something that has to go is named in the release notes of the release before it 
 
 ## Known limits
 
-- **Tested on:** a small real library with writes on (Kavita 0.9.1): a look in the browser found its seven collections
+- **Tested on:** the author's server since November 2026 (Kavita 0.9.1), where it keeps the book-series collections with
+  writes on. Before that, a small real library with writes on: a look in the browser found its seven collections
   with no book of a series missing. Also a throwaway Kavita 0.9.1 with test books.
 - A large library. The most it reads is 200 pages of 200 series, so 40,000 series.
 - Kavita versions other than 0.9.1.
