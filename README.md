@@ -13,8 +13,6 @@
 
 Keeps your [Kavita](https://github.com/Kareadita/Kavita) collections for book series filled. A series often shows up as several unrelated entries; you write one rule, and every matching book, including the next one you add, lands in the same collection.
 
-> **Status:** checked against a throwaway Kavita 0.9.1 with a handful of test books, and running with writes on one small real library. Not yet tried against a large one. Keep it in dry-run mode until `plan` shows what you expect.
-
 ```text
 $ lombo-saga plan
 would create Tower: +2 (Red Tower, Red Tower Returns)
@@ -29,7 +27,7 @@ would create Lake: +1 (Blue Lake)
 - [Commands](#commands)
 - [Settings](#settings)
 - [What stays the same in 1.x](#what-stays-the-same-in-1x)
-- [What is not verified](#what-is-not-verified)
+- [Known limits](#known-limits)
 - [Go further](#go-further)
 - [Contributing and licence](#contributing-and-licence)
 
@@ -86,12 +84,10 @@ The command names and their options, the `LOMBO_SAGA_*` setting names and what t
 1.x. New commands, settings and fields can be added, and a new setting has a default that keeps the old behaviour.
 Something that has to go is named in the release notes of the release before it is removed.
 
-## What is not verified
+## Known limits
 
-Run against a throwaway Kavita 0.9.1 with a handful of test books, and with writes on one small real library. On
-2026-11-30 a look at that library in the browser found its seven collections and no book of a series missing from its
-collection.
-
+- **Tested on:** a small real library with writes on (Kavita 0.9.1): a look in the browser found its seven collections
+  with no book of a series missing. Also a throwaway Kavita 0.9.1 with test books.
 - A large library. The most it reads is 200 pages of 200 series, so 40,000 series.
 - Kavita versions other than 0.9.1.
 - Rules that match by author only ran against an `Author/Title` folder layout; other layouts have unit tests only.
