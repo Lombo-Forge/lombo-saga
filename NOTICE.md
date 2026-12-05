@@ -9,4 +9,4 @@ works with.
 ## Credits
 
 - Cinzel (type for the banner and icon artwork): SIL Open Font License 1.1.
-- Talks to Kavita over its HTTP API, as documented by that project. No Kavita code is included.
+- Talks to Kavita (GPL-3.0) over its HTTP API, as documented by that project. No Kavita code is included.
